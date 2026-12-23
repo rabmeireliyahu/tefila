@@ -502,5 +502,14 @@
       <itunes:duration>00:05:02</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>Rab Tofi Cherem · PELE YOETZ, comida y bebida, parte 1</title>
+      <description>Rab Tofi Cherem · PELE YOETZ, comida y bebida, parte 1</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-tofi-cherem/Rab%20Tofi%20Cherem%20%C2%B7%20PELE%20YOETZ%2C%20comida%20y%20bebida%2C%20parte%201.mp3" length="12283052" type="audio/mpeg"/>
+      <guid isPermaLink="false">Rab Tofi Cherem · PELE YOETZ, comida y bebida, parte 1.mp3</guid>
+      <pubDate>Wed, 23 Dec 2026 09:26:48 -0000</pubDate>
+      <itunes:duration>00:12:47</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
